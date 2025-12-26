@@ -1,3 +1,130 @@
-/* You can add global styles to this file, and also import other style files */
+@import url(https://fonts.bunny.net/css?family=montserrat:800|nunito-sans:400);
 
 @import "tailwindcss";
+
+@plugin "daisyui";
+
+@theme {
+    --color-*: initial;
+    --font-montserrat: "Montserrat";
+    --font-nunito-sans: "Nunito Sans";
+}
+
+@utility container {
+    margin-inline: auto;
+    padding-inline: 1rem;
+    width: 100%;
+
+    @media (width >= 40rem /* 640px */
+    ) {
+        max-width: 40rem /* 640px */
+    ;
+    }
+    @media (width >= 48rem /* 768px */
+    ) {
+        padding-inline: 0;
+        max-width: 48rem /* 768px */
+    ;
+    }
+    @media (width >= 64rem /* 1024px */
+    ) {
+        max-width: 64rem /* 1024px */
+    ;
+    }
+    @media (width >= 80rem /* 1280px */
+    ) {
+        max-width: 80rem /* 1280px */
+    ;
+    }
+    @media (width >= 96rem /* 1536px */
+    ) {
+        max-width: 96rem /* 1536px */
+    ;
+    }
+}
+
+@plugin "daisyui/theme" {
+    name: "light";
+    default: true;
+    prefersdark: false;
+    color-scheme: "light";
+    --color-base-100: oklch(100% 0 0);
+    --color-base-200: oklch(98% 0 0);
+    --color-base-300: oklch(95% 0 0);
+    --color-base-content: oklch(21% .006 285.885);
+    --color-primary: oklch(45% .24 277.023);
+    --color-primary-content: oklch(93% .034 272.788);
+    --color-secondary: oklch(65% .241 354.308);
+    --color-secondary-content: oklch(94% .028 342.258);
+    --color-accent: oklch(77% .152 181.912);
+    --color-accent-content: oklch(38% .063 188.416);
+    --color-neutral: oklch(14% .005 285.823);
+    --color-neutral-content: oklch(92% .004 286.32);
+    --color-info: oklch(74% .16 232.661);
+    --color-info-content: oklch(29% .066 243.157);
+    --color-success: oklch(76% .177 163.223);
+    --color-success-content: oklch(37% .077 168.94);
+    --color-warning: oklch(82% .189 84.429);
+    --color-warning-content: oklch(41% .112 45.904);
+    --color-error: oklch(71% .194 13.428);
+    --color-error-content: oklch(27% .105 12.094);
+    --radius-selector: 0.5rem;
+    --radius-field: 0.5rem;
+    --radius-box: 0.5rem;
+    --size-selector: 0.25rem;
+    --size-field: 0.25rem;
+    --border: 1px;
+    --depth: 1;
+    --noise: 0;
+}
+
+@plugin "daisyui/theme" {
+    name: "dark";
+    default: true;
+    prefersdark: true;
+    color-scheme: "dark";
+    --color-base-100: oklch(25.33% .016 252.42);
+    --color-base-200: oklch(23.26% .014 253.1);
+    --color-base-300: oklch(21.15% .012 254.09);
+    --color-base-content: oklch(97.807% .029 256.847);
+    --color-primary: #605dff;
+    --color-primary-content: oklch(100% 0 0);
+    --color-secondary: oklch(65% .241 354.308);
+    --color-secondary-content: oklch(0% 0 0);
+    --color-accent: oklch(77% .152 181.912);
+    --color-accent-content: oklch(38% .063 188.416);
+    --color-neutral: oklch(14% .005 285.823);
+    --color-neutral-content: oklch(92% .004 286.32);
+    --color-info: oklch(74% .16 232.661);
+    --color-info-content: oklch(29% .066 243.157);
+    --color-success: oklch(76% .177 163.223);
+    --color-success-content: oklch(37% .077 168.94);
+    --color-warning: oklch(82% .189 84.429);
+    --color-warning-content: oklch(41% .112 45.904);
+    --color-error: oklch(71% .194 13.428);
+    --color-error-content: oklch(27% .105 12.094);
+    --radius-selector: 0.5rem;
+    --radius-field: 0.5rem;
+    --radius-box: 0.5rem;
+    --size-selector: 0.25rem;
+    --size-field: 0.25rem;
+    --border: 1px;
+    --depth: 1;
+    --noise: 0;
+}
+
+html {
+    font-family: var(--font-nunito-sans, "Nunito Sans"), sans-serif;
+    font-weight: 400;
+    scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-montserrat, "Montserrat"), sans-serif;
+    font-weight: 800;
+}
